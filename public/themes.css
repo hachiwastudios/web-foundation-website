@@ -1,0 +1,399 @@
+/* Hachi wa Studios Web Foundation - All 15 Themes */
+
+/* Default Theme - Clean Blue */
+:root,
+html[data-theme="default"] {
+  --primary-500: #0066cc;
+  --primary-600: #0052a3;
+  --primary-700: #003d7a;
+  --accent-500: #00cc99;
+  --accent-600: #00a37a;
+
+  --bg-body: #ffffff;
+  --bg-surface: #f9f9f9;
+  --bg-surface-secondary: #f1f1f1;
+
+  --text-primary: #1a1a1a;
+  --text-secondary: #666666;
+  --text-tertiary: #999999;
+
+  --border-subtle: #e5e5e5;
+  --border-medium: #cccccc;
+  --border-bold: #999999;
+
+  --status-success: #10b981;
+  --status-error: #ef4444;
+  --status-warning: #f59e0b;
+  --status-info: #3b82f6;
+}
+
+/* Dark Theme */
+html[data-theme="dark"] {
+  --primary-500: #3b82f6;
+  --primary-600: #2563eb;
+  --primary-700: #1d4ed8;
+  --accent-500: #8b5cf6;
+  --accent-600: #7c3aed;
+
+  --bg-body: #0f172a;
+  --bg-surface: #1e293b;
+  --bg-surface-secondary: #334155;
+
+  --text-primary: #f1f5f9;
+  --text-secondary: #cbd5e1;
+  --text-tertiary: #94a3b8;
+
+  --border-subtle: #334155;
+  --border-medium: #475569;
+  --border-bold: #64748b;
+
+  --status-success: #10b981;
+  --status-error: #ef4444;
+  --status-warning: #f59e0b;
+  --status-info: #3b82f6;
+}
+
+/* Portfolio Theme - Elegant Gold/Black */
+html[data-theme="portfolio"] {
+  --primary-500: #d4af37;
+  --primary-600: #b8941f;
+  --primary-700: #9c7a0f;
+  --accent-500: #1a1a1a;
+  --accent-600: #000000;
+
+  --bg-body: #ffffff;
+  --bg-surface: #f5f5f5;
+  --bg-surface-secondary: #e8e8e8;
+
+  --text-primary: #1a1a1a;
+  --text-secondary: #4a4a4a;
+  --text-tertiary: #7a7a7a;
+
+  --border-subtle: #e0e0e0;
+  --border-medium: #c0c0c0;
+  --border-bold: #a0a0a0;
+
+  --status-success: #10b981;
+  --status-error: #dc2626;
+  --status-warning: #f59e0b;
+  --status-info: #d4af37;
+}
+
+/* Girly Theme - Soft Pink/Purple */
+html[data-theme="girly"] {
+  --primary-500: #ec4899;
+  --primary-600: #db2777;
+  --primary-700: #be185d;
+  --accent-500: #a855f7;
+  --accent-600: #9333ea;
+
+  --bg-body: #fdf2f8;
+  --bg-surface: #fce7f3;
+  --bg-surface-secondary: #fbcfe8;
+
+  --text-primary: #831843;
+  --text-secondary: #9f1239;
+  --text-tertiary: #be123c;
+
+  --border-subtle: #fbcfe8;
+  --border-medium: #f9a8d4;
+  --border-bold: #f472b6;
+
+  --status-success: #10b981;
+  --status-error: #ef4444;
+  --status-warning: #f59e0b;
+  --status-info: #a855f7;
+}
+
+/* Gaming Theme - Neon Purple/Green */
+html[data-theme="gaming"] {
+  --primary-500: #a855f7;
+  --primary-600: #9333ea;
+  --primary-700: #7e22ce;
+  --accent-500: #10b981;
+  --accent-600: #059669;
+
+  --bg-body: #0a0a0f;
+  --bg-surface: #18181b;
+  --bg-surface-secondary: #27272a;
+
+  --text-primary: #fafafa;
+  --text-secondary: #d4d4d8;
+  --text-tertiary: #a1a1aa;
+
+  --border-subtle: #27272a;
+  --border-medium: #3f3f46;
+  --border-bold: #52525b;
+
+  --status-success: #10b981;
+  --status-error: #f43f5e;
+  --status-warning: #fbbf24;
+  --status-info: #a855f7;
+}
+
+/* Hacker Theme - Matrix Green */
+html[data-theme="hacker"] {
+  --primary-500: #00ff41;
+  --primary-600: #00cc34;
+  --primary-700: #009926;
+  --accent-500: #00ffff;
+  --accent-600: #00cccc;
+
+  --bg-body: #000000;
+  --bg-surface: #0d1117;
+  --bg-surface-secondary: #161b22;
+
+  --text-primary: #00ff41;
+  --text-secondary: #00cc34;
+  --text-tertiary: #009926;
+
+  --border-subtle: #161b22;
+  --border-medium: #1f2428;
+  --border-bold: #30363d;
+
+  --status-success: #00ff41;
+  --status-error: #ff0000;
+  --status-warning: #ffff00;
+  --status-info: #00ffff;
+}
+
+/* Corporate Theme - Professional Navy */
+html[data-theme="corporate"] {
+  --primary-500: #1e40af;
+  --primary-600: #1e3a8a;
+  --primary-700: #1e3a8a;
+  --accent-500: #dc2626;
+  --accent-600: #b91c1c;
+
+  --bg-body: #f8fafc;
+  --bg-surface: #ffffff;
+  --bg-surface-secondary: #f1f5f9;
+
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-tertiary: #64748b;
+
+  --border-subtle: #e2e8f0;
+  --border-medium: #cbd5e1;
+  --border-bold: #94a3b8;
+
+  --status-success: #059669;
+  --status-error: #dc2626;
+  --status-warning: #d97706;
+  --status-info: #0284c7;
+}
+
+/* Nature Theme - Earthy Greens */
+html[data-theme="nature"] {
+  --primary-500: #16a34a;
+  --primary-600: #15803d;
+  --primary-700: #166534;
+  --accent-500: #84cc16;
+  --accent-600: #65a30d;
+
+  --bg-body: #f0fdf4;
+  --bg-surface: #dcfce7;
+  --bg-surface-secondary: #bbf7d0;
+
+  --text-primary: #14532d;
+  --text-secondary: #166534;
+  --text-tertiary: #15803d;
+
+  --border-subtle: #bbf7d0;
+  --border-medium: #86efac;
+  --border-bold: #4ade80;
+
+  --status-success: #16a34a;
+  --status-error: #dc2626;
+  --status-warning: #ca8a04;
+  --status-info: #0891b2;
+}
+
+/* Creative Theme - Vibrant Orange */
+html[data-theme="creative"] {
+  --primary-500: #f97316;
+  --primary-600: #ea580c;
+  --primary-700: #c2410c;
+  --accent-500: #eab308;
+  --accent-600: #ca8a04;
+
+  --bg-body: #fffbeb;
+  --bg-surface: #fef3c7;
+  --bg-surface-secondary: #fde68a;
+
+  --text-primary: #78350f;
+  --text-secondary: #92400e;
+  --text-tertiary: #a16207;
+
+  --border-subtle: #fde68a;
+  --border-medium: #fcd34d;
+  --border-bold: #fbbf24;
+
+  --status-success: #16a34a;
+  --status-error: #dc2626;
+  --status-warning: #f59e0b;
+  --status-info: #f97316;
+}
+
+/* Minimal Theme - Clean Black/White */
+html[data-theme="minimal"] {
+  --primary-500: #000000;
+  --primary-600: #1a1a1a;
+  --primary-700: #333333;
+  --accent-500: #666666;
+  --accent-600: #4a4a4a;
+
+  --bg-body: #ffffff;
+  --bg-surface: #fafafa;
+  --bg-surface-secondary: #f5f5f5;
+
+  --text-primary: #000000;
+  --text-secondary: #666666;
+  --text-tertiary: #999999;
+
+  --border-subtle: #f0f0f0;
+  --border-medium: #d9d9d9;
+  --border-bold: #bfbfbf;
+
+  --status-success: #000000;
+  --status-error: #000000;
+  --status-warning: #666666;
+  --status-info: #333333;
+}
+
+/* Sunset Theme - Warm Yellows/Oranges */
+html[data-theme="sunset"] {
+  --primary-500: #fb923c;
+  --primary-600: #f97316;
+  --primary-700: #ea580c;
+  --accent-500: #fbbf24;
+  --accent-600: #f59e0b;
+
+  --bg-body: #fffbeb;
+  --bg-surface: #fef3c7;
+  --bg-surface-secondary: #fed7aa;
+
+  --text-primary: #78350f;
+  --text-secondary: #92400e;
+  --text-tertiary: #b45309;
+
+  --border-subtle: #fed7aa;
+  --border-medium: #fdba74;
+  --border-bold: #fb923c;
+
+  --status-success: #16a34a;
+  --status-error: #dc2626;
+  --status-warning: #f59e0b;
+  --status-info: #fb923c;
+}
+
+/* Tech Theme - Vibrant Sky Blue */
+html[data-theme="tech"] {
+  --primary-500: #0ea5e9;
+  --primary-600: #0284c7;
+  --primary-700: #0369a1;
+  --accent-500: #06b6d4;
+  --accent-600: #0891b2;
+
+  --bg-body: #f0f9ff;
+  --bg-surface: #e0f2fe;
+  --bg-surface-secondary: #bae6fd;
+
+  --text-primary: #0c4a6e;
+  --text-secondary: #075985;
+  --text-tertiary: #0369a1;
+
+  --border-subtle: #bae6fd;
+  --border-medium: #7dd3fc;
+  --border-bold: #38bdf8;
+
+  --status-success: #14b8a6;
+  --status-error: #ef4444;
+  --status-warning: #f59e0b;
+  --status-info: #0ea5e9;
+}
+
+/* Pastel Theme - Soft Lavender/Pink */
+html[data-theme="pastel"] {
+  --primary-500: #c084fc;
+  --primary-600: #a855f7;
+  --primary-700: #9333ea;
+  --accent-500: #f9a8d4;
+  --accent-600: #f472b6;
+
+  --bg-body: #faf5ff;
+  --bg-surface: #f3e8ff;
+  --bg-surface-secondary: #e9d5ff;
+
+  --text-primary: #581c87;
+  --text-secondary: #6b21a8;
+  --text-tertiary: #7e22ce;
+
+  --border-subtle: #e9d5ff;
+  --border-medium: #d8b4fe;
+  --border-bold: #c084fc;
+
+  --status-success: #34d399;
+  --status-error: #f87171;
+  --status-warning: #fbbf24;
+  --status-info: #c084fc;
+}
+
+/* Ocean Theme - Deep Blue */
+html[data-theme="ocean"] {
+  --primary-500: #0369a1;
+  --primary-600: #075985;
+  --primary-700: #0c4a6e;
+  --accent-500: #06b6d4;
+  --accent-600: #0891b2;
+
+  --bg-body: #ecfeff;
+  --bg-surface: #cffafe;
+  --bg-surface-secondary: #a5f3fc;
+
+  --text-primary: #164e63;
+  --text-secondary: #155e75;
+  --text-tertiary: #0e7490;
+
+  --border-subtle: #a5f3fc;
+  --border-medium: #67e8f9;
+  --border-bold: #22d3ee;
+
+  --status-success: #14b8a6;
+  --status-error: #ef4444;
+  --status-warning: #f59e0b;
+  --status-info: #0369a1;
+}
+
+/* Retro Theme - Vintage Orange/Mustard */
+html[data-theme="retro"] {
+  --primary-500: #d97706;
+  --primary-600: #b45309;
+  --primary-700: #92400e;
+  --accent-500: #ca8a04;
+  --accent-600: #a16207;
+
+  --bg-body: #fef3c7;
+  --bg-surface: #fde68a;
+  --bg-surface-secondary: #fcd34d;
+
+  --text-primary: #78350f;
+  --text-secondary: #92400e;
+  --text-tertiary: #b45309;
+
+  --border-subtle: #fcd34d;
+  --border-medium: #fbbf24;
+  --border-bold: #f59e0b;
+
+  --status-success: #16a34a;
+  --status-error: #dc2626;
+  --status-warning: #d97706;
+  --status-info: #ca8a04;
+}
+
+/* Apply theme colors globally */
+body {
+  background-color: var(--bg-body);
+  color: var(--text-primary);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
