@@ -161,33 +161,6 @@ export default function Footer() {
               ))}
             </ul>
           </div>
-
-          {/* Quick Install */}
-          <div>
-            <h4 style={{
-              fontSize: '0.875rem',
-              fontWeight: 600,
-              marginBottom: '1rem',
-              color: 'var(--text-primary)',
-              textTransform: 'uppercase',
-              letterSpacing: '0.05em'
-            }}>
-              Quick Start
-            </h4>
-            <div style={{
-              background: '#1e1e1e',
-              padding: '0.75rem',
-              borderRadius: '6px',
-              fontFamily: 'monospace',
-              fontSize: '0.75rem',
-              color: '#d4d4d4',
-              overflow: 'auto'
-            }}>
-              <code style={{ whiteSpace: 'nowrap' }}>
-                npx @hachiwastudios/web-foundation
-              </code>
-            </div>
-          </div>
         </div>
 
         {/* Copyright */}

@@ -18,6 +18,7 @@ export default function Playground() {
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Web Foundation Playground</title>
   <link rel="stylesheet" href="https://unpkg.com/@hachiwastudios/web-foundation@1.0.0/template/assets/css/utility.css">
+  <script src="https://unpkg.com/@hachiwastudios/web-foundation@1.0.0/template/assets/js/hachiwa.js" defer></script>
 </head>
 <body class="bg-body text-primary p-6">
 
@@ -92,15 +93,33 @@ export default function Playground() {
   const updatePreview = () => {
     if (iframeRef.current) {
       const iframe = iframeRef.current;
-      const document = iframe.contentDocument || iframe.contentWindow.document;
-      document.open();
-      document.write(code);
-      document.close();
+      const iframeDoc = iframe.contentDocument || iframe.contentWindow.document;
+
+      // Clear previous content
+      iframeDoc.open();
+      iframeDoc.write(code);
+      iframeDoc.close();
+
+      // Ensure all external resources are loaded
+      if (iframeDoc.head) {
+        // Force reload of stylesheets if needed
+        const links = iframeDoc.head.querySelectorAll('link[rel="stylesheet"]');
+        links.forEach(link => {
+          const href = link.getAttribute('href');
+          if (href) {
+            link.setAttribute('href', href);
+          }
+        });
+      }
     }
   };
 
   useEffect(() => {
-    updatePreview();
+    // Initial load with a small delay to ensure iframe is ready
+    const timer = setTimeout(() => {
+      updatePreview();
+    }, 100);
+    return () => clearTimeout(timer);
   }, []);
 
   useEffect(() => {
@@ -450,6 +469,7 @@ export default function Playground() {
           <iframe
             ref={iframeRef}
             title="preview"
+            sandbox="allow-scripts allow-same-origin allow-forms"
             style={{
               flex: 1,
               width: '100%',

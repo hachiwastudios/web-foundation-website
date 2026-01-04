@@ -154,7 +154,7 @@ export default function ProjectStatus() {
           empowering them to build complete portfolios and projects by writing minimal but real code—not relying on AI.
           <br />
           <span style={{ marginTop: '0.5rem', display: 'inline-block', fontSize: '0.8125rem', fontStyle: 'italic' }}>
-            This is a month-long project that needs your support, ideas, and feedback to grow!
+            This is a months-long project that needs your support, ideas, and feedback to grow!
           </span>
         </p>
       </div>
